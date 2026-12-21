@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Joshitha Varshini! 👋
 
-<!--
-**Joshitha191007/Joshitha191007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Computer Science Engineering Student
 
-Here are some ideas to get you started:
+Passionate about learning programming, exploring new technologies, and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+- C Programming
+- Python Programming
+- Object-Oriented Programming in Java
+- Data Structures and Algorithms in C
+
+📚 Currently Learning
+- HTML & CSS
+- Database Management Systems (MySQL and MongoDB)
+- Web Development
+
+🚀 Goals
+- Build real-world projects.
+- Improve problem-solving skills.
+- Participate in hackathons.
+- Collaborate with other developers.
+
+📫 Connect with Me
+- GitHub: [@Joshitha191007](https://github.com/Joshitha191007)
