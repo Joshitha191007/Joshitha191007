@@ -14,12 +14,15 @@ Passionate about learning programming, exploring new technologies, and building 
 - HTML & CSS
 - Database Management Systems (MySQL and MongoDB)
 - Web Development
-
+  
+## 🛠️ Projects
+- StudyBuddy — Smart Study Planner(https://github.com/Joshitha191007/StudyBuddy-smart-study-planner) — Plan study tasks, track progress and focus with a Pomodoro timer.
+Live Demo
+- PocketPlan — Student Budget Planner(https://github.com/Joshitha191007/pocketplan-student-budget) — Track student expenses, savings goals and weekly savings challenges. Live Demo
+  
 ## 🚀 Goals
 - Build real-world projects.
 - Improve problem-solving skills.
 - Participate in hackathons.
 - Collaborate with other developers.
 
-## 📫 Connect with Me
-- GitHub: [@Joshitha191007](https://github.com/Joshitha191007)
